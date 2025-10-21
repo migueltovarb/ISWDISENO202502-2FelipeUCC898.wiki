@@ -1,7 +1,7 @@
 # 🧭 Navegación del Proyecto
 
 ## 🏠 Inicio
-- [🏡 Página Principal](1.Home)
+- [🏡 Página Principal](1. Home)
 
 ---
 
