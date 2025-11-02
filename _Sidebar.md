@@ -23,7 +23,6 @@
 - [🧠 HU013](Historia-Usuario-013)
 - [🧠 HU014](Historia-Usuario-014)
 - [🧠 HU015](Historia-Usuario-015)
-- [📚 Glosario de Términos](Glosario)
 
 ---
 
