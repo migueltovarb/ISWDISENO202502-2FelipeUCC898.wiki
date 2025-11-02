@@ -28,10 +28,11 @@
 
 ## 🧱 Modelado y Diseño
 - [📈 Diagramas UML](Diagramas-UML)
-  - [📘 Diagrama de Clases](Diagrama-de-Clases)
-  - [📗 Diagrama de Casos de Uso](Casos-de-Uso)
+  - [📘 User Story Map](User-Story-Map)
   - [📙 Diagrama de Contexto](Diagrama-de-Contexto)
-  - [📕 Diagrama de Secuencia](Diagrama-de-Secuencia)
+  - [📒 Diagrama de Componentes](Diagrama-de-Componentes)
+  - [📗 Diagrama de clases](Diagrama-de-clases)
+  - [📕 Diagrama vista de desarrollo](Diagrama-de-desarrollo)
 - [🏗 Arquitectura del Sistema](Arquitectura)
 
 ---
