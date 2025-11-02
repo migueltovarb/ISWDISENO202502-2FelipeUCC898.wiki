@@ -7,8 +7,7 @@
 
 ## 📋 Documentación Base
 - [📌 Requerimientos Funcionales](Requerimientos-Funcionales)
-- [📚 Escenarios de calidad] (Escenarios-Calidad)
-- [🧩 Escenarios de calidad](Escenarios-Calidad)
+- [📚 Escenarios de calidad](Escenarios-Calidad)
 - [🧠 Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 - [📚 Glosario de Términos](Glosario)
 
