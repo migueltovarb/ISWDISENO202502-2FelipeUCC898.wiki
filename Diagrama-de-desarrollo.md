@@ -1,1 +1,1 @@
-<img width="16346" height="7062" alt="Untitled diagram-2025-11-01-182239" src="https://github.com/user-attachments/assets/981475b0-3b09-403e-ab75-70bf0e169954" />
+<img width="6585" height="5992" alt="Untitled diagram-2025-11-02-082144 (1)" src="https://github.com/user-attachments/assets/dd8fb3bc-368f-4e19-8298-be033b36648b" />
