@@ -8,7 +8,7 @@
 ## 📋 Documentación Base
 - [📌 Requerimientos Funcionales](Requerimientos-Funcionales)
 - [📚 Escenarios de calidad](Escenarios-Calidad)
-- [🧠 Requerimientos No Funcionales](Requerimientos-No-Funcionales)
+- [🧠 HU001](Historia-Usuario-001)
 - [📚 Glosario de Términos](Glosario)
 
 ---
