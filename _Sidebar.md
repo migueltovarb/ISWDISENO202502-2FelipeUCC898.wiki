@@ -7,6 +7,7 @@
 
 ## 📋 Documentación Base
 - [📌 Requerimientos Funcionales](Requerimientos-Funcionales)
+- [📚 Escenarios de calidad] (Escenarios-Calidad)
 - [🧩 Historias de Usuario y User Story Map](Historias-de-Usuario)
 - [🧠 Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 - [📚 Glosario de Términos](Glosario)
