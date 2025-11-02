@@ -44,7 +44,7 @@ El backend está construido con tecnologías modernas y orientadas a servicios:
 - **Lenguaje:** Java 17  
 - **Framework:** Spring Boot  
 - **Gestor de dependencias:** Maven  
-- **Base de datos:** MySQL  
+- **Base de datos:** NoSQL Mongo DB
 - **Pruebas y peticiones:** Postman  
 - **Control de versiones:** Git & GitHub  
 - **Contenedores:** Docker (en implementación futura)
