@@ -1,5 +1,5 @@
-## Módulo 1: Autenticación y Gestión de Perfil
-
-| ID | Historia de Usuario | Descripción | Criterios de Aceptación | Prioridad |
-|----|---------------------|-------------|--------------------------|-----------|
-| HU001 | Registro de usuario | Como usuario nuevo, quiero registrarme con mi nombre, correo y contraseña, para crear mi cuenta personal en el sistema. | - El sistema debe mostrar un formulario con los campos: Nombre (mínimo 3 caracteres), Correo electrónico (obligatorio), Contraseña (mínimo 8 caracteres, con una mayúscula, una minúscula y un número).<br>- El sistema debe validar que el correo no esté registrado previamente.<br>- Si los datos son válidos, el sistema crea la cuenta y redirige al usuario a la página principal.<br>- Si ocurre un error, se debe mostrar un mensaje descriptivo. | Must Have |
+| *ID* | *Historia de Usuario* | *Descripción* |
+|------|----------------------|---------------|
+| *HU001* | *Registro de usuario* | Como usuario nuevo, quiero registrarme con mi nombre, correo y contraseña, para crear mi cuenta personal en el sistema. |
+| *Criterios de Aceptación:* | - El sistema debe mostrar un formulario con los campos: Nombre (mínimo 3 caracteres), Correo electrónico (obligatorio), Contraseña (mínimo 8 caracteres, con una mayúscula, una minúscula y un número).<br>- El sistema debe validar que el correo no esté registrado previamente.<br>- Si los datos son válidos, el sistema crea la cuenta y redirige al usuario a la página principal.<br>- Si ocurre un error, se debe mostrar un mensaje descriptivo. |
+| *Prioridad* | Must Have |
