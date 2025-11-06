@@ -11,7 +11,7 @@
 
 Endpoints para registro, login y gestión básica de usuarios.
 
---
+
 
 ### 🔑 Autenticación (Login y Registro)
 
@@ -39,7 +39,7 @@ Todos los *endpoints* (excepto `/api/users/register`, `/api/users/login`, `/api/
 
 Gestión de transacciones (ingresos y gastos).
 
---
+
 
 ### 📝 Endpoints de Transacciones
 
@@ -56,7 +56,7 @@ Gestión de transacciones (ingresos y gastos).
 
 Gestión de categorías de transacciones.
 
---
+
 
 ### 📝 Endpoints de Categorías
 
@@ -73,7 +73,7 @@ Gestión de categorías de transacciones.
 
 Reportes financieros y resúmenes.
 
---
+
 
 ### 📈 Endpoints de Reportes
 
@@ -88,7 +88,7 @@ Reportes financieros y resúmenes.
 
 Endpoint de estado de la aplicación.
 
---
+
 
 ### 🩺 Health Controller
 
