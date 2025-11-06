@@ -33,16 +33,12 @@
   - [📒 Diagrama de Componentes](Diagrama-de-Componentes)
   - [📗 Diagrama de clases](Diagrama-de-clases)
   - [📕 Diagrama vista de desarrollo](Diagrama-de-desarrollo)
-- [🏗 Arquitectura del Sistema](Arquitectura)
-
 ---
 
-## ⚙️ Desarrollo Backend
-- [💻 Configuración del Proyecto](Configuracion-Backend)
-- [🧩 Estructura de Paquetes](Estructura-de-Paquetes)
+## ⚙️ Test Backend
+
 - [🌐 Endpoints y API REST](Endpoints-Postman)
-- [📦 Base de Datos y Entidades](Base-de-Datos)
-- [🧰 Controladores, Servicios y Repositorios](Componentes-Backend)
+
 
 ---
 
@@ -50,18 +46,9 @@
 - [🐳 Dockerización del Proyecto](Dockerizacion)
 - [🧪 Pruebas con Postman](Pruebas-Postman)
 - [⚡ Guía de Ejecución Local](Guia-Ejecucion)
-
----
-
-## 🧾 Reportes y Avances
-- [📅 Cronograma de Desarrollo](Cronograma)
-- [🧭 Sprint Backlog](Sprint-Backlog)
-- [📈 Bitácora de Avance](Bitacora)
-- [📊 Informe Final](Informe-Final)
-
 ---
 
 ## 👨‍💻 Autor
-- **Felipe Narváez**  
+- **Felipe Narváez Gómez**  
   🎓 *Ingeniería de Software — 2025*  
-  📧 felipen@gmail.com  
+  📧 felipe.narvaezg@campusucc.edu.co 
