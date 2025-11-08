@@ -103,18 +103,6 @@ Esta wiki se actualizará constantemente conforme avance el desarrollo e integra
 
 ---
 
-## 📚 Organización de la Wiki
-
-Para facilitar la navegación, esta wiki se organiza en las siguientes secciones:
-
-- [**Requerimientos Funcionales**](https://github.com/tuusuario/tu-repo/wiki/Requerimientos-Funcionales)  
-- [**Historias de Usuario y User Story Map**](https://github.com/tuusuario/tu-repo/wiki/Historias-de-Usuario)  
-- [**Modelos y Diagramas UML**](https://github.com/tuusuario/tu-repo/wiki/Diagramas-UML)  
-- [**Arquitectura del Sistema**](https://github.com/tuusuario/tu-repo/wiki/Arquitectura)  
-- [**Endpoints y Ejemplos en Postman**](https://github.com/tuusuario/tu-repo/wiki/Endpoints-Postman)  
-
----
-
 ✍️ **Autor:** Felipe Narváez  
 🎓 **Proyecto académico — Ingeniería de Software, 2025**  
 📆 **Estado:** En desarrollo  
