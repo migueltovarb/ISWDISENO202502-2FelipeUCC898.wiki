@@ -42,12 +42,6 @@
 
 ---
 
-## 🚀 Despliegue y Pruebas
-- [🐳 Dockerización del Proyecto](Dockerizacion)
-- [🧪 Pruebas con Postman](Pruebas-Postman)
-- [⚡ Guía de Ejecución Local](Guia-Ejecucion)
----
-
 ## 👨‍💻 Autor
 - **Felipe Narváez Gómez**  
   🎓 *Ingeniería de Software — 2025*  
