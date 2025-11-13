@@ -18,6 +18,7 @@
   - [📗 Diagrama de clases](Diagrama-de-clases)
   - [📕 Diagrama vista de desarrollo](Diagrama-de-desarrollo)
   - [📙 Diagrama de despliegue](Diagrama-de-despliegue)
+  - [📒 Diagrama de desarrollo frontend](Diagrama-de-desarrollo-Frontend)
 ---
 
 ## ⚙️ Test Backend
