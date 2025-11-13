@@ -16,9 +16,9 @@
   - [📙 Diagrama de Contexto](Diagrama-de-Contexto)
   - [📒 Diagrama de Componentes](Diagrama-de-Componentes)
   - [📗 Diagrama de clases](Diagrama-de-clases)
-  - [📕 Diagrama vista de desarrollo](Diagrama-de-desarrollo)
+  - [📕 Diagrama vista de desarrollo backend](Diagrama-de-desarrollo-backend)
+  - [📒 Diagrama vista de desarrollo frontend](Diagrama-de-desarrollo-Frontend)
   - [📙 Diagrama de despliegue](Diagrama-de-despliegue)
-  - [📒 Diagrama de desarrollo frontend](Diagrama-de-desarrollo-Frontend)
 ---
 
 ## ⚙️ Test Backend
