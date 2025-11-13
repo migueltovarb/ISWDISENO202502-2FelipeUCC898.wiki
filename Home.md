@@ -7,6 +7,8 @@ El proyecto se desarrolla como parte de un ejercicio académico de **Ingeniería
 
 Este sistema busca fomentar la educación financiera y la toma de decisiones informadas, ofreciendo una herramienta práctica y adaptable tanto para uso educativo como para su futura implementación en entornos reales.
 
+vista desplegada: [SISTEMA GESTION DE GASTOS](https://expenses-frontend-plum.vercel.app/)
+
 ---
 
 ## 🎯 Objetivo General
