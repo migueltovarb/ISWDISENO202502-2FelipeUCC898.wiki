@@ -17,6 +17,7 @@
   - [📒 Diagrama de Componentes](Diagrama-de-Componentes)
   - [📗 Diagrama de clases](Diagrama-de-clases)
   - [📕 Diagrama vista de desarrollo](Diagrama-de-desarrollo)
+  - [📙 Diagrama de despliegue](Diagrama-de-despliegue)
 ---
 
 ## ⚙️ Test Backend
